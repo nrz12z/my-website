@@ -10,13 +10,12 @@ import {
   AnimatePresence,
 } from "framer-motion";
 import Overlay from "./Overlay";
-import { withBasePath } from "@/lib/paths";
 
 const TOTAL_FRAMES = 40;
 
 const getFramePath = (index: number): string => {
   const frameNumber = String(index + 1).padStart(3, "0");
-  return withBasePath(`/sequence/ezgif-frame-${frameNumber}.png`);
+  return `/sequence/ezgif-frame-${frameNumber}.png`;
 };
 
 export default function ScrollyCanvas() {
