@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Sparkles, Clock, Compass, BookOpen } from "lucide-react";
+import { withBasePath } from "@/lib/paths";
 
 interface ApplicationItem {
   id: string;
@@ -28,7 +29,7 @@ const APPLICATIONS: ApplicationItem[] = [
       "A web application for creating interactive romantic proposals, allowing users to craft and share personalized proposal experiences online.",
     status: "Existing Deployed Project",
     statusTone: "live",
-    image: "/projects/app-heartnote.jpg",
+    image: withBasePath("/projects/app-heartnote.jpg"),
     url: "https://proposal-app-g076.netlify.app/",
     tags: ["Interactive Web App", "Personalized Experiences", "Live Deployment"],
     featured: true,
@@ -42,7 +43,7 @@ const APPLICATIONS: ApplicationItem[] = [
       "A planned personal AI assistant project built around voice interaction, personal computer assistance, and connected-device capabilities.",
     status: "In Development",
     statusTone: "dev",
-    image: "/projects/app-aura.jpg",
+    image: withBasePath("/projects/app-aura.jpg"),
     tags: ["Voice Interaction", "Desktop Assistance", "Connected Devices"],
   },
   {

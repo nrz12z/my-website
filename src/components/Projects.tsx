@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Sparkles, X, Layers, Cpu, ExternalLink } from "lucide-react";
+import { withBasePath } from "@/lib/paths";
 
 export interface ProjectItem {
   id: string;
@@ -31,7 +32,7 @@ const PROJECTS: ProjectItem[] = [
       "Real-time WebGPU volumetric shader studio & metallic ribbon physics engine.",
     description:
       "Designed and engineered a browser-native compute shader sandbox capable of simulating 1.2M anisotropic particles and brushed chrome refraction surfaces at a locked 120Hz refresh rate.",
-    image: "/projects/project-aether.jpg",
+    image: withBasePath("/projects/project-aether.jpg"),
     metrics: [
       { label: "Frame Budget", value: "8.3ms" },
       { label: "GPU Particles", value: "1.2M" },
@@ -51,7 +52,7 @@ const PROJECTS: ProjectItem[] = [
       "Spatial soundscape canvas and multi-layered acoustic telemetry interface.",
     description:
       "Built an interactive spatial mixing environment combining WebAudio FFT analyzers, frosted glass depth layers, and kinetic typography that responds organically to harmonic frequency shifts.",
-    image: "/projects/project-kinetix.jpg",
+    image: withBasePath("/projects/project-kinetix.jpg"),
     metrics: [
       { label: "Audio Latency", value: "< 4ms" },
       { label: "Active Creators", value: "48K+" },
@@ -71,7 +72,7 @@ const PROJECTS: ProjectItem[] = [
       "Node-based spatial operating surface & hardware-grade dark UI system.",
     description:
       "Architected a zero-compromise dark glassmorphic design system and tactile node-graph canvas engineered for real-time AI synthesis pipelines and low-light mastering suites.",
-    image: "/projects/project-vesper.jpg",
+    image: withBasePath("/projects/project-vesper.jpg"),
     metrics: [
       { label: "Components", value: "140+" },
       { label: "Bundle Core", value: "18KB" },
@@ -91,7 +92,7 @@ const PROJECTS: ProjectItem[] = [
       "Architectural cybernetic exhibition featuring procedural light tunnels.",
     description:
       "Created an atmospheric virtual gallery driven by scroll-linked camera choreography, raymarched volumetric corridors, and custom post-processing bloom calibrated for cinema displays.",
-    image: "/projects/project-monolith.jpg",
+    image: withBasePath("/projects/project-monolith.jpg"),
     metrics: [
       { label: "Visitors", value: "310K" },
       { label: "Avg. Session", value: "6m 42s" },
