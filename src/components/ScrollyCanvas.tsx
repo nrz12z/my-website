@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useEffect, useRef, useState, useCallback } from "react";
@@ -14,12 +13,9 @@ import Overlay from "./Overlay";
 
 const TOTAL_FRAMES = 40;
 
-const BASE_PATH =
-  process.env.NODE_ENV === "production" ? "/my-website" : "";
-
 const getFramePath = (index: number): string => {
   const frameNumber = String(index + 1).padStart(3, "0");
-  return `${BASE_PATH}/sequence/ezgif-frame-${frameNumber}.png`;
+  return `/sequence/ezgif-frame-${frameNumber}.png`;
 };
 
 export default function ScrollyCanvas() {
